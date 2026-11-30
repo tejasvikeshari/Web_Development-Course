@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms- lets learn it </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Form to apply as a teaching assistant in sigma web development course...</h1>
+    <script src="script.js"></script>
+    <form action="post">
+        <!-- <div> tag in HTML is a block-level container used to group multiple HTML elements together for styling and layout purposes using CSS and JavaScript. -->
+       <div> <label for="name">Name:</label><br>
+<input type="text" name="name" placeholder="enter your name" autofocus><br><br>
+       </div>
+<!-- br tag is used to shift the text to the next line -->
+ <label for="email">Email:</label><br>
+<input type="email" name="email" placeholder="enter your email" required><br><br>
+<label for="age">Age:</label><br>
+<input type="number" name="age" placeholder="enter your age" required><br><br>
+ <label for="gender">Gender:</label><br>
+<select name="gender" required>
+        <option value="">Select your gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="experience">Do you have experience as a teaching assistant?</label><br>
+<input type ="radio" name ="experience" value="yes" required>Yes
+<input type ="radio" name ="experience" value="no" required>No<br><br>
+<div>
+<label for="message">Message:</label><br>
+<textarea  id= "message"name="message" placeholder="write your message here..." required rows="4" cols="50"></textarea><br><br>
+</div>
+    <input type="submit" value="Apply">
+    </form>
+</body>
+</html>
