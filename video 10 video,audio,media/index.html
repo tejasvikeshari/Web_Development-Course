@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>video ,audio,media in HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- video -->
+     <video src="video.mp4" width="320" height="240" controls autoplay loop muted></video>
+     <video src="video.mp4" width="320" height="240" controls poster="poster.jpeg"></video>
+     <!-- audio -->
+         <audio src="audio.mp3" controls autoplay loop muted preload></audio>
+
+ <!-- media--SVG (Scalable Vector Graphics)
+Definition: SVG is an image format used to create vector-based graphics using XML. It allows images to be resized without losing quality.
+Why do we use SVG?
+1. It creates high-quality graphics.
+2. Images do not become blurry when zoomed.
+3. It is used for icons, logos and illustrations.
+4. It supports animation and interactivity.
+5. It is supported by HTML. -->
+ <svg  width="100" height="100">
+  <circle cx="50" cy="50" r="40" stroke="green" stroke-width="4" fill="yellow" />
+  </svg>
+  <img src="./image.svg" alt="SVG Image" width="100" height="100">
+
+
+  <!-- iframe-- dusri websites ko apne website me embedded kr sakte hai  -->
+   
+   <iframe src="https://www.codecademy.com" width="560" height="315" frameborder="0" allowfullscreen></iframe>
+<!-- video me share then embedded krke code mil jayega -->
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/XZwBNDGuWGU&amp;start=852" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed"
+    title="YouTube video"
+    allowfullscreen>
+</iframe>
+
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/M7lc1UVf-VE"
+    title="YouTube Video"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+</body>
+
+</html>
+
