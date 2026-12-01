@@ -1,0 +1,15 @@
+body{
+     background-color: rgb(197, 199, 188);
+}
+/* Styles for elements with the class "red" */
+.red{
+     color: rgb(224, 12, 12);
+     
+}
+.bg-yellow{
+     background-color: rgb(216, 213, 17);
+}
+/* Styles for the element with the ID "firstdiv" */
+#firstdiv{
+     /* background-color: blue; */
+}
