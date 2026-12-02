@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css box model</title>
+</head>
+<style>
+    .box{
+        background-color: yellow;
+        
+        height: 200px;
+        padding: 20px;
+        margin: 20px;
+        border: 23px solid red;
+        box-sizing: border-box;
+    }
+     .box1{
+        background-color: blue;
+    
+        height: 200px;
+        padding: 20px;
+        margin: 20px;
+        border: 23px solid rgb(12, 8, 8);
+        box-sizing: border-box;
+    }
+    /* agr koi do element ki margin overlap kare toh jiski margin jada hoi hai woh marginn lene hai ..margin collapse ka concept hai */
+</style>
+<body>
+    <div class="box">
+        This is a simple div element.
+        hey 
+        
+    </div>
+     <div class="box1">
+        This is a simple div element.
+         
+        
+    </div>
+</body>
+</html>
