@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css specificity and cascade</title>
+    <style>
+/* the specificity of this selector is 1 */
+        h1 {
+          background-color: rgb(0, 162, 255);
+        /* the specificity of this selector is 10 */
+        }
+         /* the specificity of this selector is 1+ 10 ..toh yeh wla phir chalega
+        h1.yellow {
+          background-color: yellow;
+        }*/
+
+
+         /* the specificity of this selector is 10 */
+        .purple {
+          background-color: purple;
+        }
+
+        /* it will override the previous rules */
+        .red {
+          background-color: red;
+        }
+    </style> 
+</head>
+<body>
+    <h1 class="yellow purple red">
+        CSS specificity and cascade are important concepts in web development. Specificity determines which CSS rule is applied to an element when multiple rules could apply. It is calculated based on the types of selectors used in the rule. Cascade refers to the order in which CSS rules are applied, with later rules overriding earlier ones if they have the same specificity. Understanding these concepts helps developers write more effective and maintainable CSS.
+    order of specificity:
+    Inline CSS > ID Selector > Class Selector > Element Selector > Universal Selector
+    <!-- cascading algorithm:
+    1. Position and Order of Appearance
+    2. Specificity
+    3. Origin
+    4. Importance
+    Exam Point: Cascading Algorithm helps the browser decide which CSS rule should be applied when multiple CSS declarations conflict. -->
+    
+    <!-- specificity values:
+    ID = 100
+    Class = 10
+    Element = 1
+    Universal = 0
+    Inline CSS = 1000 -->
+    </h1>
+</body>
+</html> 
