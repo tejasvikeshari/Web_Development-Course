@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css display property </title>
+    <style>
+   * {
+                margin: 0;
+                padding: 4px;
+                box-sizing: border-box;
+            }
+
+        .box{
+            /* basically div is a block level element ...but we can also set the display property    */
+            /* display:inline;*/
+            display: inline-block ;
+            padding: 20px;
+            border: 4px solid rgb(18, 58, 233);
+            margin: 20px auto;
+        }
+        .box1{
+            /* display: grid; */
+            display:flex;
+            justify-content: center;
+            padding: 20px;
+            border: 4px solid rgb(18, 58, 233);
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+      <div class="box">
+        i am a box
+      </div>
+      <div class="box1">
+        i am another box
+      </div>
+</body>
+</html>
