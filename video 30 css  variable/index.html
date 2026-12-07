@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css variable</title>
+    <style>
+        /* variable ..yeh declare krne se ..jaha jaha color set krna ho ek bar me ho jayega ..it also used to handele various property*/
+        :root{
+            --color:blueviolet;
+            --seccolor: red;
+            /* --defpadd: 23px; */
+        }
+        *{
+            margin: 20px;
+            padding:0;
+        }
+        .nav{
+            background-color: var(--color);
+            
+
+        }
+        .container{
+            background-color: var(--seccolor);
+        }
+        ul li{
+            padding: 23px
+        }
+        ul{
+            display:flex;
+            gap:20px;
+        }
+        ul li:first-child{
+                   --color:rgb(252, 237, 25);
+                    background-color: var(--color);
+        }
+    </style>
+</head>
+<body>
+  <div class="nav"  >
+    <ul>
+        <li>home</li>
+        <li>contact</li>
+        <li>about</li>
+        
+    </ul>
+
+  </div>
+  <div class="container">
+    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Similique nesciunt sed id. Eum consectetur dolor repellendus aut quasi ex beatae neque obcaecati, animi fugit blanditiis eaque ipsum illum. Itaque, placeat.
+  </div>
+</body>
+</html>
