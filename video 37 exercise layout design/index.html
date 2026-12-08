@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Web Development Journey</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            background-color: antiquewhite;
+        }
+
+        /* Navbar */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            border: 4px solid rgb(27, 26, 26);
+            background-color: pink;
+            color: blue;
+
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+
+            gap: 30px;
+            padding: 20px;
+
+            list-style: none;
+        }
+
+        /* Navbar Links */
+        nav ul li a {
+            text-decoration: none;
+            color: blue;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* Cards Section */
+        .card {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            gap: 90px;
+            margin: 44px;
+            padding: 44px;
+        }
+
+        .card1,
+        .card2 {
+            background-color: yellowgreen;
+            border-radius: 5px;
+            border: 2px solid black;
+
+            height: 350px;
+            width: 350px;
+
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .card1 h1,
+        .card2 h1 {
+            margin-bottom: 20px;
+            font-size: 25px;
+        }
+
+        /* Main Section */
+        .main {
+            border: 3px solid rgb(25, 26, 26);
+            border-radius: 4px;
+
+            background-color: rgb(27, 27, 26);
+            color: white;
+
+            padding: 40px;
+            text-align: center;
+            line-height: 1.8;
+            margin-bottom:20px;
+        }
+
+        .main h1 {
+            margin-bottom: 20px;
+        }
+
+        .main h3 {
+            margin-bottom: 15px;
+        }
+
+        /* Fixed Circle */
+        .side {
+            width: 50px;
+            height: 50px;
+
+            background-color: orange;
+            border-radius: 50%;
+
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 25px;
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        /* Circle Hover Effect */
+        .side:hover {
+            background-color: darkorange;
+            transform: scale(1.15);
+        }
+
+        /* Footer */
+        footer {
+            border: 3px solid rgb(25, 26, 26);
+
+            background-color: lavender;
+            color: rgb(226, 23, 23);
+
+            padding: 25px;
+            text-align: center;
+            line-height: 2;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#learning">My Learning</a></li>
+                <li><a href="#projects">My Projects</a></li>
+                <li><a href="#goals">My Goals</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Cards Section -->
+    <main id="learning">
+
+        <div class="card">
+
+            <div class="card1">
+
+                <h1>Where It Started 🚀</h1>
+
+                My journey into web development started with
+                curiosity about how websites are created.
+                I started learning HTML to understand webpage
+                structure and then explored CSS to make
+                websites attractive.
+
+            </div>
+
+            <div class="card2">
+
+                <h1>What I'm Learning Now 💻</h1>
+
+                Currently, I'm exploring JavaScript and
+                improving my frontend development skills.
+                I practice by creating small projects and
+                experimenting with different website layouts.
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Introduction Section -->
+    <div class="main" id="home">
+
+        <h1>WELCOME TO MY WEB DEVELOPMENT JOURNEY!</h1>
+
+        <h3>Every expert was once a beginner.</h3>
+
+        <p>
+            Hi! I'm Tejasvi, a Computer Science Engineering
+            student passionate about web development.
+            My journey started with simple HTML pages,
+            and slowly I discovered the creative world
+            of CSS and frontend development.
+        </p>
+
+        <p>
+            I'm learning, experimenting, making mistakes
+            and improving every day. This is just the
+            beginning of my journey!
+        </p>
+
+    </div>
+
+    <!-- Projects Section -->
+    <div id="projects" class="main">
+        <h1>My Projects 💻</h1>
+        <p>Every project is a new opportunity to learn and grow.</p>
+    </div>
+
+    <!-- Goals Section -->
+    <div id="goals" class="main">
+        <h1>My Goals 🎯</h1>
+        <p>Learn, Practice, Build and Become a Frontend Developer.</p>
+    </div>
+
+    <!-- Fixed Circle -->
+    <div class="side"
+         onclick="document.getElementById('footer').scrollIntoView({behavior: 'smooth'})">
+        ↓
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+
+        <h3>The Journey Continues... ✨</h3>
+
+        Keep Learning | Keep Building | Keep Growing
+
+        <p>
+            &copy; 2026 My Web Development Journey
+        </p>
+
+    </footer>
+
+</body>
+</html>
+```
