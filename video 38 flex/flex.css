@@ -1,0 +1,39 @@
+ .container{
+    display: flex;
+     /* justify items nhi hota hai flex box me  */
+ /* justify-content:flex-end;  */
+            justify-content: space-around;
+            /* flex direction use krte hai element ki direction set krne ko  */
+            flex-direction: column;
+
+flex-wrap:wrap;
+/* wrap reverse bhi hota hai  */
+/* flexwrap tab use krte hai jab  content jadyada ho jata hai toh overflow krke hide na ho ..uske niche aa jaye  */
+            align-items: center;
+            /* align item tab use krte hai jab content ek hi line me rahta hai aur use center me lana hota hai  */
+            align-content:center;
+            /* align item tab use krte hai jab content jyada line me rahta hai aur use center me lana hota hai  */
+
+            gap:30px;
+            row-gap:30px;
+            column-gap:22px;
+
+        }
+
+        .item{
+            flex-grow:1;
+            /* isme matlb ek item kitne jagaha le rha hai */
+            flex-shrink:2;
+            /* item do tak shrink hoga kisi bhi device me */
+
+        }
+
+        .item1{
+            /* sirf wo item apne ap ko aign krega */
+            align-self:flex-start;
+ 
+        }
+/* item ki order decide krne ke liye  */
+        .order-1{
+            order: 1;
+        }
