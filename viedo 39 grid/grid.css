@@ -1,0 +1,25 @@
+.container{
+       border: 2px solid red;
+       display: grid;
+       box-sizing: border-box;
+       /* grid-template-columns: 120px 100px ; */
+       /* agr naam dena go toh  */
+            grid-template-rows: [phela] 100px [doosra]100px [tisra] 100px;
+
+            /* fr ek unit hai jo grid me use hota ahi ...idhr 1fr ka mtlb hai 1fraction of width  */
+        width:22vw;
+      grid-template-columns: 1fr 1fr 1fr ;
+/* justify item property isme hoti hai */
+
+/* place-content:center;...hota ahi ise align-content aur justify-cintent center ho jata hi  */
+}
+.item{
+    border: 2px  solid black;
+    height: 55px;
+    width: 55px;
+}
+.item-4{
+    grid-row:1/2;
+    grid-column:1/2;
+    grid-row:doosra/tisra;
+}

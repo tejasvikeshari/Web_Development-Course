@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid area</title>
+    <style>
+        .container{
+       border: 2px solid red;
+       display: grid;
+       box-sizing: border-box;
+       /* CSS Grid में grid-area का use किसी grid item को एक particular area में place करने के लिए किया जाता है। */
+       /* ovarlap bhi horta hai grid me  */
+     grid-template-areas: "nav nav nav" 
+                 "side article article"
+     "footer footer footer";
+/* 1. Example
+मान लो हमें एक webpage बनाना है जिसमें:
+- Header ऊपर हो।
+- Sidebar left में हो।
+- Main content बीच में हो।
+- Footer नीचे हो।
+इसके लिए हम grid-area use कर सकते हैं। */
+
+}
+.item{
+    border: 2px  solid rgb(245, 45, 45);
+height :33px;
+
+}
+.item-1{
+ background-color: rgb(138, 159, 228);
+grid-area:nav;
+
+}
+.item-2{
+ background-color: rgb(143, 224, 13);
+grid-area:side;
+
+}
+.item-3{
+ background-color: rgb(240, 140, 18);
+grid-area:article;
+
+}
+.item-4{
+    background-color: bisque;
+grid-area:footer;
+
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item-1">1</div>
+        <div class="item item-2">2</div>
+        <div class="item item-3">3</div>
+        <div class="item item-4">4</div>
+        <div class="item item-5">5</div>
+        
+    </div>
+</body>
+</html>
