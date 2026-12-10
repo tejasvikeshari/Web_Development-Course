@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: beige;
+            font-family: cursive;
+        }
+
+        header {
+            background-color: white;
+            position: sticky;
+            top: 0;
+            z-index: index 100;
+
+        }
+
+        nav {
+            border: 1px solid grey;
+            background-color: white;
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 200px;
+        }
+
+        img {
+
+            height: 40px;
+            width: 40px;
+            border: 1px solid black;
+            background-color: black
+        }
+
+        ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            font-size: 14px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-text p{
+            font-size:10px;
+        }
+
+        h1 {
+
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        h4 {
+
+            text-align: center;
+            margin-top: 10px;
+        }
+        li:hover{
+            color: blue;
+            cursor:pointer;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_logo_icon_white.png" alt="image">
+
+                <div class="logo-text">
+                    <h2>UltraEdit</h2>
+                    <p>An Idera, Inc. Company</p>
+                </div>
+            </div>
+
+            <ul>
+                <li>Products </li>
+                <li>Pricing </li>
+                <li>Resources</li>
+                <li>About us</li>
+
+            </ul>
+        </nav>
+    </header>
+    <h1>Download UltraEdit</h1>
+    <h4>
+        Choose your operating system and download the latest version of the editor.
+        New users get a free 7-day trial after downloading UltraEdit.</h4>
+</body>
+
+</html>
